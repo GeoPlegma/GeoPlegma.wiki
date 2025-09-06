@@ -32,3 +32,7 @@ A new structure was devised, primarily making crate and trait names more express
 ## DGGRS registry
 
 Work started on a [DGGRS registry](https://github.com/GeoPlegma/dggrs-registry) expressed in RDF. A draft web ontology was encoded, as also a few DGGRS examples. This registry will in the near future provide unique URIs identifying DGGRS and their implementation through the W3ID project. These can then be applied in the [API Factory](https://github.com/GeoPlegma/GeoPlegma/blob/master/api/src/factory.rs).
+
+## Acknowledgement
+
+The GeoPlegma project thanks the OpenGeoHub Foundation and their staff for hosting this code sprint.
