@@ -19,11 +19,11 @@ A roadmap to a first official release was settled upon. A consensus emerged on h
 
 A new structure was devised, primarily making crate and trait names more expressive. The relevant member crates now are:
 
-- *`api`* (previously `dggrs`): contains the user faced API and the adapters to external libraries (DGGRID, DGGAL, etc). `Dggrs:Port` was also renamed to `DggrsApi`. 
+- **`api`** (previously `dggrs`): contains the user faced API and the adapters to external libraries (DGGRID, DGGAL, etc). `Dggrs:Port` was also renamed to `DggrsApi`. 
 
-- *`gp-proj`*: functionalities to map the spherical surface into polyhedra faces. Transforms latitude-longitude pairs into Cartesian coordinates and the inverse. May in the near future also provide baricentric coordinates relative to the concerned polyhedron face. To decide on the identification of the concerned polyhdron face. 
+- **`gp-proj`**: functionalities to map the spherical surface into polyhedra faces. Transforms latitude-longitude pairs into Cartesian coordinates and the inverse. May in the near future also provide baricentric coordinates relative to the concerned polyhedron face. To decide on the identification of the concerned polyhdron face. 
 
-- *`gp-dggrs`*: internal implementations of DGGRS. All methods to tessalate polydron faces and apply zones indexes reside in this member crate. This crate will expose/comply to its own API, meant for internal project use.
+- **`gp-dggrs`**: internal implementations of DGGRS. All methods to tessalate polydron faces and apply zones indexes reside in this member crate. This crate will expose/comply to its own API, meant for internal project use.
 
 ## JavaScript bindings
 
