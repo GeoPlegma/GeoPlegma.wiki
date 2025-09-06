@@ -23,11 +23,13 @@ A new structure was devised, primarily making crate and trait names more express
 
 - **`api`** (previously `dggrs`): contains the user faced API and the adapters to external libraries (DGGRID, DGGAL, etc). `Dggrs:Port` was also renamed to `DggrsApi`. 
 
-- **`gp-proj`**: functionalities to map the spherical surface into polyhedra faces. Transforms latitude-longitude pairs into Cartesian coordinates and the inverse. May in the near future also provide baricentric coordinates relative to the concerned polyhedron face. To decide on the identification of the concerned polyhdron face. 
+- **`gp-proj`**: functionalities to map the spherical surface into polyhedra faces. Transforms latitude-longitude pairs into Cartesian coordinates and the inverse. May in the near future also provide baricentric coordinates relative to the concerned polyhedron face. To decide on the identification of the concerned polyhedron face. 
 
-- **`gp-dggrs`**: internal implementations of DGGRS. All methods to tessalate polydron faces and apply zones indexes reside in this member crate. This crate will expose/comply to its own API, meant for internal project use.
+- **`gp-dggrs`**: internal implementations of DGGRS. All methods to tessellate polyhedron faces and apply zones indexes reside in this member crate. This crate will expose/comply to its own API, meant for internal project use.
 
 ## JavaScript bindings
+
+JavaScript bindings are fully functional. At the moment, it's only providing DGGRID, but as time goes on and as more development keeps growing in GeoPlegma, more things will be added to it. It works strictly on server side frontends, not on client-side, eventually client-side support will be added for the new grid implementations (DGGRID will not have client-side support). The other third-party library included in GeoPlegma already provide JavaScript bindings or have underlying issues.
 
 ## DGGRS registry
 
