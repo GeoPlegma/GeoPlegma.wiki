@@ -15,6 +15,8 @@ A roadmap to a first official release was settled upon. A consensus emerged on h
 
 - An **index**. This will be Z7 for hexagons and the DGGS.jl approach for the diamonds (also developed in parallel). 
 
+![GeoPlegma roadmap sketch](https://pasteboard.co/vVZo8OBCAD4W.jpg)
+
 ## Project restructure
 
 A new structure was devised, primarily making crate and trait names more expressive. The relevant member crates now are:
