@@ -37,4 +37,4 @@ Work started on a [DGGRS registry](https://github.com/GeoPlegma/dggrs-registry) 
 
 ## Acknowledgement
 
-The GeoPlegma project thanks the OpenGeoHub Foundation and their staff for hosting this code sprint.
+The GeoPlegma project thanks the [OpenGeoHub Foundation](https://opengeohub.org/) and their staff for hosting this code sprint.
