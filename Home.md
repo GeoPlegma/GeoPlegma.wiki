@@ -4,4 +4,4 @@ Housekeeping for the GeoPlegma project. Actual project documentation and user ma
 
 # Code sprints
 
-* [Wageningen 4/5-9-2025](https://github.com/GeoPlegma/GeoPlegma/wiki/Wageningen-4-and-5%E2%80%909%E2%80%902025) 
+* [Wageningen 4/5-9-2025](https://github.com/GeoPlegma/GeoPlegma/wiki/Wageningen-4-and-5) 
