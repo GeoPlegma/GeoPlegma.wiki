@@ -15,7 +15,7 @@ A roadmap to a first official release was settled upon. A consensus emerged on h
 
 - An **index**. This will be Z7 for hexagons and the DGGS.jl approach for the diamonds (also developed in parallel). 
 
-![GeoPlegma roadmap sketch](https://pasteboard.co/vVZo8OBCAD4W.jpg)
+![GeoPlegma roadmap sketch](https://media.licdn.com/dms/image/v2/D4D22AQHe-cVZ68LcTw/feedshare-shrink_2048_1536/B4DZklaR8AJYAw-/0/1757269271387?e=1759968000&v=beta&t=KadWdLV8GCQgbs4A8qavZ6WKY5REXmm_N4ChhUCrbpM)
 
 ## Project restructure
 
